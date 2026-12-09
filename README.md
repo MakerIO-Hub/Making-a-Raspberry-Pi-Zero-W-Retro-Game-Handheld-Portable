@@ -16,13 +16,19 @@ Follow the complete Raspberry Pi Zero W Retro Game Console project:
 
 - 📺 **Part 1 – Full Handheld Build:** [Watch the Full Build & Testing Video](https://youtu.be/bb3McqdNa0c)
 - 📺 **Part 2 – Making It Portable:** [Watch the Portable Power System Build](https://youtu.be/xu1qENdJqgE)
-- 📺 **Part 3 – RetroPie Setup:** Watch the RetroPie Installation & Game Setup Video
+- 📺 **Part 3 – RetroPie Setup:** [Watch the RetroPie Installation & Game Setup Video](https://youtu.be/Qgqt82NFEl8)
 
 ### **📖 Project Guides**
 
 - **Part 1 – Full Handheld Build:** [View the Full Handheld Build Guide](https://github.com/MakerIO-Hub/RetroPie-handheld-console-guide-for-Raspberry-Pi-Zero-W)
 - **Part 2 – Making It Portable:** [View the Portable Power System Guide](https://github.com/MakerIO-Hub/Making-a-Raspberry-Pi-Zero-W-Retro-Game-Handheld-Portable)
 - **Part 3 – RetroPie Setup:** [View the RetroPie Installation & Game Setup Guide](https://github.com/MakerIO-Hub/Raspberry-Pi-Zero-W-Retro-Game-Console-RetroPie-Setup)
+
+
+## Related Project & Video
+
+- **Project Comparison:** [ESP32-S3 vs. Raspberry Pi Zero W – Full Retro Game Console Comparison](https://github.com/MakerIO-Hub/esp32-s3-vs-raspberry-pi-zero-w)
+- **YouTube Video:** [Watch the Full Comparison on YouTube](https://youtu.be/VFUmD_T6-2g)
 
 ---
 
